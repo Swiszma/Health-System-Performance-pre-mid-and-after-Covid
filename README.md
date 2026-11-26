@@ -17,7 +17,7 @@ The report was built in Power BI, and every headline number was checked a second
 * [Process](#process)
 * [Analyze](#analyze)
 * [Share](#share)
-* [Act](#ask)
+* [Act](#act)
   
 ## Ask
 ### The Business Task
