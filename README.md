@@ -12,12 +12,12 @@ The report was built in Power BI, and every headline number was checked a second
 
 ## Table of Contents
 * [Ask](ask)
-* [Prepare](prepare)
-* [Tools](tools)
-* [Process](process)
-* [Analyze](analyze)
-* [Share](share)
-* [Act](ask)
+* [Prepare](#prepare)
+* [Tools](#tools)
+* [Process](#process)
+* [Analyze](#analyze)
+* [Share](#share)
+* [Act](#ask)
   
 ## Ask
 ### The Business Task
